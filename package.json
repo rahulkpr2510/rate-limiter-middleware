@@ -1,0 +1,22 @@
+{
+  "name": "rate-limiter-middleware",
+  "version": "1.0.0",
+  "description": "a rate limiter middleware in express that allows only 5 request per user per minute",
+  "keywords": [
+    "edzy",
+    "rate-limiter",
+    "middleware"
+  ],
+  "license": "ISC",
+  "author": "Rahul Kapoor",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": " node src/server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}
