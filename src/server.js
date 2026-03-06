@@ -1,5 +1,7 @@
 import "dotenv/config";
 import app from "./app.js";
+import console from "console";
+import process from "process";
 
 const PORT = Number(process.env.PORT || 3000);
 
