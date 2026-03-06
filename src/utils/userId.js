@@ -1,5 +1,7 @@
 import "dotenv/config";
 import { v4 as uuidv4 } from "uuid";
+import process from "process";
+import console from "console";
 
 export const attachUserId = (req, res, next) => {
   let userId = req.cookies?.userId;

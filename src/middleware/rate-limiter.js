@@ -1,4 +1,6 @@
 import "dotenv/config";
+import process from 'process';
+import console from 'console';
 
 const RATE_LIMIT = Number(process.env.RATE_LIMIT || 5);
 const WINDOW = Number(process.env.RATE_WINDOW_SEC || 60) * 1000;
@@ -75,7 +77,7 @@ function attachResponseMeta(res, count, resetAt) {
   };
 }
 
-function logAccess(userId, count) {
+function logAccess(userId, count, blocked) {
   console.log(
     `⚡ [RATE] ${userId} → ${count}/${RATE_LIMIT} requests | Window active`
   );
